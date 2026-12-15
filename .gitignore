@@ -1,0 +1,6 @@
+.env
+.venv/
+resumes/
+__pycache__/
+resumes
+resumes
